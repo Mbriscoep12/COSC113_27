@@ -4,12 +4,21 @@ public class StudentInfo{
     //Return_Type (void) METHOD_Name (main) (PARAM_TYPE PARAM_NAME){
     //  Revelant code
     // }
+
+    //Declared attributes
     String FN;
     String LN;
     int ID;
     double GPA;
+
+
+
     public static void main(String[] args) {
-        System.out.println("Hello Java!");
+
+
+        StudentInfo st_1;
+        st_1 = new StudentInfo();
+
     }
 }
 
