@@ -1,3 +1,5 @@
+//https://github.com/Mbriscoep12/COSC113_27/blob/master/src/StudentInfo.java
+
 public class StudentInfo{
     //Every Java project will have only a single main method
     //Method = Grouped revelant code
